@@ -1,0 +1,100 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Profile page styles */
+.page {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  color: #111;
+}
+
+.topbar {
+  text-align: left;
+  padding: 1rem 2rem;
+  background: linear-gradient(90deg, #12c2e9, #c471ed);
+  color: #fff;
+}
+.topbar h1 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+.topbar h2 {
+  margin: 0.25rem 0 0 0;
+  font-size: 1rem;
+  opacity: 0.95;
+}
+
+.profile-container {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background-image: url('https://imgs.search.brave.com/OA84dXlw9iy3bO5VRqJHcNJSOxIF_Uzm6CUQVdN3fX8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1Qk5qSXhOR1Zq/TTJZdE9HVTNNeTAw/Tm1ZMUxXRXpOVGt0/T1dVek1EY3lPVFps/TTJFMVhrRXlYa0Zx/Y0djQC5qcGc');
+  background-size: cover;
+  background-position: center;
+}
+
+.profile-card {
+  width: 520px;
+  background: rgba(255,255,255,0.92);
+  padding: 1.5rem 2rem;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  text-align: left;
+}
+
+.profile-card .label {
+  margin: 0.6rem 0 0.2rem 0;
+  color: #222;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.profile-card .value {
+  margin: 0 0 0.4rem 0;
+  color: #0b3b2e;
+  font-size: 1rem;
+}
+
+@media (max-width: 600px) {
+  .profile-card { width: 92%; }
+}
