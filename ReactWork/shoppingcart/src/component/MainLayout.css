@@ -1,0 +1,10 @@
+:root{ --nav-bg:#0f172a; --link:#fff; --accent:#6366f1 }
+
+.main-nav{ display:flex; gap:12px; align-items:center; justify-content:center; padding:18px 12px; background:linear-gradient(90deg,var(--nav-bg),#111827); }
+
+.nav-link{ color:var(--link); padding:10px 18px; text-decoration:none; border-radius:8px; background:transparent; font-weight:600; transition:transform .12s ease, background .12s ease }
+
+.nav-link:hover{ transform:translateY(-2px); background:rgba(255,255,255,0.03) }
+
+@media (max-width:600px){ .main-nav{ flex-direction:column; gap:8px } }
+

@@ -1,0 +1,20 @@
+:root{ --accent:#0ea5a4; --bg:#f8fafc; --card:#ffffff; --muted:#64748b }
+
+.auth-container{ min-height:55vh; display:flex; align-items:center; justify-content:center; padding:2.5rem 1rem; background:var(--bg)}
+
+.auth-form{ width:100%; max-width:420px; background:var(--card); padding:1.8rem; border-radius:12px; box-shadow:0 8px 24px rgba(2,6,23,0.06)}
+
+.auth-form h2{ text-align:center; margin-bottom:1rem; color:#0f172a }
+
+.form-group{ margin-bottom:1rem }
+
+.form-control{ width:100%; padding:.6rem .75rem; font-size:1rem; border:1px solid #e6eef6; border-radius:8px }
+
+.form-control:focus{ outline:none; box-shadow:0 0 0 4px rgba(14,165,164,0.08); border-color:var(--accent) }
+
+.btn{ width:100%; padding:.7rem; border-radius:10px; background:var(--accent); color:#fff; border:none; font-weight:600 }
+
+.form-text{ color:var(--muted); font-size:.85rem }
+
+@media (max-width:480px){ .auth-form{ padding:1rem }}
+
